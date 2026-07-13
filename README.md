@@ -378,10 +378,3 @@ Code style: follow PSR-12; keep controllers thin and add tests for new behavior.
 
 
 
-
-If you want, I can:
-- Replace screenshot placeholders with images from `docs/screenshots/` or `public/` when provided
-- Run a repo-wide scan to standardize `btn-xs` → `btn-sm` and add accessible labels
-
-
-
