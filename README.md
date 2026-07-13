@@ -5,7 +5,7 @@
 
 # Construction CRM (ProjexaCon) 🚧
 
-[![Laravel](https://img.shields.io/badge/Laravel-12.0-red?logo=laravel&logoColor=white)](https://laravel.com) [![PHP](https://img.shields.io/badge/PHP-8.2-blue?logo=php&logoColor=white)](https://www.php.net/) [![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql&logoColor=white)](https://www.mysql.com) [![Bootstrap](https://img.shields.io/badge/Bootstrap-3.4-purple?logo=bootstrap&logoColor=white)](https://getbootstrap.com) [![Vite](https://img.shields.io/badge/Vite-bundler-yellow?logo=vite&logoColor=white)](https://vitejs.dev) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Laravel](https://img.shields.io/badge/Laravel-12.0-red?logo=laravel&logoColor=white)](https://laravel.com) [![PHP](https://img.shields.io/badge/PHP-8.2-blue?logo=php&logoColor=white)](https://www.php.net/) [![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql&logoColor=white)](https://www.mysql.com) [![Bootstrap](https://img.shields.io/badge/Bootstrap-3.4-purple?logo=bootstrap&logoColor=white)](https://getbootstrap.com) [![Vite](https://img.shields.io/badge/Vite-bundler-yellow?)
 
 A role-based Construction Customer Relationship & Project Management system built with Laravel, designed to centralize project tracking, site reporting, materials tracking, billing and handover workflows.
 
@@ -374,18 +374,9 @@ Code style: follow PSR-12; keep controllers thin and add tests for new behavior.
 
 ---
 
-## License
 
-This project is licensed under the MIT License - see the `LICENSE` file for details.
 
----
 
-## Author
-
-- Your Name — your.email@example.com
-- GitHub: https://github.com/your-username
-
----
 
 If you want, I can:
 - Replace screenshot placeholders with images from `docs/screenshots/` or `public/` when provided
