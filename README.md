@@ -115,14 +115,14 @@ RBAC is implemented via seeded roles and middleware checks.
 ```mermaid
 flowchart LR
 	subgraph Client
-		B[Browser / Client Portal]
+		B["Browser / Client Portal"]
 	end
 
 	subgraph Server
-		A[Laravel App (Controllers, Services, Jobs)]
-		DB[(MySQL)]
-		Queue[(Queue Worker)]
-		Storage[(Local/Cloud Storage)]
+		A["Laravel App<br/>(Controllers, Services, Jobs)"]
+		DB["MySQL"]
+		Queue["Queue Worker"]
+		Storage["Local / Cloud Storage"]
 	end
 
 	B -->|HTTP(S)| A
