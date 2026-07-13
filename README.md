@@ -375,6 +375,19 @@ Code style: follow PSR-12; keep controllers thin and add tests for new behavior.
 
 ---
 
+## 👩‍💻 Author
+
+**Gowthami**
+
+🎓 Master of Computer Applications (MCA)
+
+🏫 Manipal Institute of Technology
+
+💻 GitHub: https://github.com/Gowthami-shankar
+
+---
+
+⭐ If you found this project useful, please consider giving it a Star ⭐.
 
 
 
