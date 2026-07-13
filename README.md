@@ -113,24 +113,25 @@ RBAC is implemented via seeded roles and middleware checks.
 ## System Architecture
 
 ```mermaid
-flowchart LR
-	subgraph Client
-		B["Browser / Client Portal"]
-	end
+flowchart TD
 
-	subgraph Server
-		A["Laravel App<br/>(Controllers, Services, Jobs)"]
-		DB["MySQL"]
-		Queue["Queue Worker"]
-		Storage["Local / Cloud Storage"]
-	end
+A[Client Browser]
+B[Laravel Routes]
+C[Controllers]
+D[Models]
+E[(MySQL Database)]
+F[Blade Views]
+G[Storage]
+H[Mail Services]
 
-	B -->|HTTP(S)| A
-	A --> DB
-	A --> Storage
-	A --> Queue
-	Queue --> A
-	Storage -->|Files| B
+A --> B
+B --> C
+C --> D
+D --> E
+C --> F
+F --> A
+C --> G
+C --> H
 ```
 
 Notes: Jobs are used for email delivery, PDF generation and heavy imports. Storage can be local or S3-compatible.
